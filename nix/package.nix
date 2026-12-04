@@ -45,9 +45,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   # Dropping layer-shell means abandoning the default feature set, so the
   # remaining default (ble) has to be named again.
   buildNoDefaultFeatures = !layerShell;
-  buildFeatures =
-    lib.optional adwaita "adwaita"
-    ++ lib.optional (!layerShell) "ble";
+  buildFeatures = lib.optional adwaita "adwaita" ++ lib.optional (!layerShell) "ble";
 
   # Where the GTK4 helper looks for its gettext catalogs at runtime.
   UCABLED_LOCALEDIR = "${placeholder "out"}/share/locale";
@@ -75,9 +73,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
     # GDK loads its backends as modules, so keep the GTK libraries reachable.
     wrapProgram $out/bin/ucable-agent-helper \
       --prefix LD_LIBRARY_PATH : "${
-        lib.makeLibraryPath (
-          [ gtk4 ] ++ lib.optional layerShell gtk4-layer-shell
-        )
+        lib.makeLibraryPath ([ gtk4 ] ++ lib.optional layerShell gtk4-layer-shell)
       }"
 
     # Compile the gettext catalogs for the GTK4 helper.
