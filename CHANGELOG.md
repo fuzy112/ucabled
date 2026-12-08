@@ -6,6 +6,15 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [0.6.0-pre]
 
+## [0.5.1] - 2026-12-08
+
+### Security
+
+- Update `serde_json` to 1.0.157, fixing three deserialization flaws
+  (RUSTSEC-2026-0649, RUSTSEC-2026-0650, RUSTSEC-2026-0659).  The crate
+  reaches the build only as a build-time dependency of `bluer`; no
+  untrusted JSON is deserialized at runtime.
+
 ## [0.5.0] - 2026-11-02
 
 ### Added
@@ -312,7 +321,8 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 Initial release.
 
-[0.6.0-pre]: https://github.com/fuzy112/ucabled/compare/v0.5.0...HEAD
+[0.6.0-pre]: https://github.com/fuzy112/ucabled/compare/v0.5.1...HEAD
+[0.5.1]: https://github.com/fuzy112/ucabled/compare/v0.5.0...v0.5.1
 [0.5.0]: https://github.com/fuzy112/ucabled/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/fuzy112/ucabled/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/fuzy112/ucabled/compare/v0.2.1...v0.3.0
