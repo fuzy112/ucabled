@@ -4,6 +4,13 @@ All notable changes to this project are documented here.  The format
 follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the
 project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.5.2]
+
+### Security
+
+- Update `ecdsa` to 0.17.1 (RUSTSEC-2026-0662) and the `serde` family
+  to 1.0.230, replacing yanked releases.
+
 ## [0.5.1] - 2026-12-08
 
 ### Security
