@@ -50,7 +50,7 @@ gh release view "$tag" >/dev/null 2>&1 \
     || die "GitHub release $tag does not exist yet; push the tag and wait for the Release workflow"
 
 out=debian-build
-nix run .#deb -- all
+nix --experimental-features 'nix-command flakes' run .#deb -- all
 
 # Both distributions produce identically named .deb files (the dpkg version
 # is the same), so tag the asset names with the distribution to avoid a

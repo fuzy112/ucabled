@@ -6,6 +6,13 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [0.6.0-pre]
 
+## [0.5.2] - 2026-12-18
+
+### Security
+
+- Update `ecdsa` to 0.17.1 (RUSTSEC-2026-0662) and the `serde` family
+  to 1.0.230, replacing yanked releases.
+
 ## [0.5.1] - 2026-12-08
 
 ### Security
@@ -321,7 +328,8 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 Initial release.
 
-[0.6.0-pre]: https://github.com/fuzy112/ucabled/compare/v0.5.1...HEAD
+[0.6.0-pre]: https://github.com/fuzy112/ucabled/compare/v0.5.2...HEAD
+[0.5.2]: https://github.com/fuzy112/ucabled/compare/v0.5.1...v0.5.2
 [0.5.1]: https://github.com/fuzy112/ucabled/compare/v0.5.0...v0.5.1
 [0.5.0]: https://github.com/fuzy112/ucabled/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/fuzy112/ucabled/compare/v0.3.0...v0.4.0
